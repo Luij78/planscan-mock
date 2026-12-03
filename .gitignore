@@ -1,0 +1,9 @@
+node_modules/
+dist/
+site/
+*.log
+server.log
+tunnel.log
+.DS_Store
+.env
+.env.*
